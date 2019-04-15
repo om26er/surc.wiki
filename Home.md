@@ -4,3 +4,4 @@ We only support snap as a distribution method, so to be able to install on a Lin
 ```bash
 sudo snap install surc
 ```
+Ok, so I too can edit this ... @oddjobz
